@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Maksym Shershun is a Cornell Dyson student studying business analytics, finance, and philosophy.">
+  <meta name="theme-color" content="#172725">
+  <title>Maksym Shershun | Cornell Dyson</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header wrap">
+    <a class="wordmark" href="#top" aria-label="Maksym Shershun, home">Maksym Shershun<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#education">Education</a><a class="nav-contact" href="#contact">Get in touch</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Cornell Dyson · Class of 2028</p>
+        <h1>Curious mind.<br><em>Thoughtful</em><br>work.</h1>
+        <p class="hero-intro">Hi, I’m Maksym. I study business analytics and finance at Cornell, with a curiosity for the ideas and people behind every decision.</p>
+        <div class="actions"><a class="button button-dark" href="#experience">Explore my experience</a><a class="text-link" href="https://www.linkedin.com/in/maksym-shershun/">LinkedIn</a></div>
+      </div>
+      <div class="portrait-wrap">
+        <div class="portrait-fallback" aria-hidden="true">MS</div>
+        <img class="portrait" src="profile.jpg" alt="Portrait of Maksym Shershun" onerror="this.remove()">
+        <div class="portrait-caption"><span>MAKSYM SHERSHUN</span><span>ITHACA, NY</span></div>
+      </div>
+    </section>
+    <section class="intro-section" id="about">
+      <div class="wrap intro-grid">
+        <div><p class="section-label">A little about me</p><h2>Numbers tell a story.<br><em>People give it meaning.</em></h2></div>
+        <div class="intro-text"><p>I’m a junior at Cornell’s Dyson School of Applied Economics and Management, concentrating in Business Analytics and Finance and minoring in Philosophy.</p><p>From co-founding a coffee shop in Ukraine to managing finances for TEDxCornell, I’ve developed an appreciation for thoughtful analysis, practical problem-solving, and the people behind a good idea.</p><a class="inline-link" href="#contact">Let’s connect</a></div>
+      </div>
+    </section>
+    <section class="experience wrap section-pad" id="experience">
+      <div class="section-heading"><div><p class="section-label">Selected experience</p><h2>Learning by <em>doing.</em></h2></div><p>A few experiences that have shaped how I work, lead, and learn.</p></div>
+      <div class="experience-list">
+        <article class="experience-row"><div class="experience-meta"><span>TEDxCornell</span><span>Sep 2025 – Present</span></div><div><h3>Vice President of Finance</h3><p>Oversee a $15K+ operating budget, collaborate across teams on forecasting and spending, and build relationships with sponsoring partners.</p><div class="tags"><span>Budgeting</span><span>Partnerships</span><span>Leadership</span></div></div></article>
+        <article class="experience-row"><div class="experience-meta"><span>KKR</span><span>Sep 2024 – Present</span></div><div><h3>Accelerator Scholar</h3><p>Participate in workshops and case-based learning on private equity, impact investing, and career development with KKR professionals.</p><div class="tags"><span>Investing</span><span>Case studies</span></div></div></article>
+        <article class="experience-row"><div class="experience-meta"><span>Drink &amp; Think Coffee</span><span>Jul 2022 – Dec 2022</span></div><div><h3>Co-Founder &amp; General Manager</h3><p>Helped launch a mission-driven coffee shop in Mukachevo, Ukraine. Developed a market positioning strategy that increased foot traffic by 40% in three months and used Excel to track operations.</p><div class="tags"><span>Entrepreneurship</span><span>Operations</span><span>Excel</span></div></div></article>
+        <article class="experience-row"><div class="experience-meta"><span>Cornell University</span><span>Aug 2025 – Dec 2025</span></div><div><h3>Course Assistant · Spreadsheet Modeling</h3><p>Supported students with Excel-based financial and business modeling, data visualization, and scenario planning.</p><div class="tags"><span>Teaching</span><span>Financial modeling</span></div></div></article>
+      </div>
+    </section>
+    <section class="education-section" id="education"><div class="wrap education-grid"><div><p class="section-label light-label">Education &amp; skills</p><h2>Grounded in<br><em>curiosity.</em></h2><p class="education-intro">A foundation in business, an analytical toolkit, and a broader perspective from philosophy.</p></div><div class="education-details"><div class="education-item"><span class="small-label">Education</span><h3>Cornell University</h3><p>Charles H. Dyson School of Applied Economics and Management</p><p>B.S. in Applied Economics and Management · Expected May 2028</p><p>Business Analytics &amp; Finance concentrations · Philosophy minor</p></div><div class="education-item"><span class="small-label">Tools &amp; credentials</span><p>Excel · SQL · Python · Adobe Creative Cloud</p><p>FINRA SIE · CFI Financial Modeling &amp; Valuation Analyst · Bloomberg Market Concepts &amp; Finance Fundamentals</p></div><div class="education-item"><span class="small-label">Languages</span><p>Ukrainian and Russian (native) · German (elementary)</p></div></div></div></section>
+    <section class="contact wrap section-pad" id="contact"><p class="section-label">Get in touch</p><h2>Let’s start a<br><em>conversation.</em></h2><p>Interested in connecting? I’d love to hear from you.</p><div class="actions"><a class="button button-dark" href="mailto:ms3796@cornell.edu">Email Maksym</a><a class="text-link" href="https://www.linkedin.com/in/maksym-shershun/">Connect on LinkedIn</a><a class="text-link resume-link" href="resume.pdf" hidden>View résumé</a></div></section>
+  </main>
+  <footer class="wrap footer"><span>© 2026 Maksym Shershun</span><span>Thoughtfully made · Ithaca, NY</span></footer>
+  <script>fetch('resume.pdf', {method: 'HEAD'}).then(function(response) { if (response.ok && (response.headers.get('content-type') || '').includes('pdf')) document.querySelector('.resume-link').hidden = false; }).catch(function() {});</script>
+</body>
+</html>
